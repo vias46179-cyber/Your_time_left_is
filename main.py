@@ -1,0 +1,7 @@
+today = input(f"Enter today's date\n Enter in ddmmyyyy\n")
+birthday = input("Lets calculate how many years ,month and days you are going to live on this planet Earth\nEnter your Birthdate\n Ensure to put in format of ddmmyyyy\n")
+year_born = int(birthday[4:8])
+year_left = int(birthday[4:8]) + int(90) - int(today[4:8])
+month_left = int(birthday[2:4]) - int(today[2:4])
+days_left = int(birthday[0:2])-int(today[0:2])
+print(f"Hence in total you are left with\n{days_left} days {month_left} months and {year_left} years left on this earth")
